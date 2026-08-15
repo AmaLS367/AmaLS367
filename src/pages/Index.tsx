@@ -6,7 +6,6 @@ import { HeroSection } from "@/components/Home/HeroSection";
 import { StackSection } from "@/components/Home/StackSection";
 import { ContactSection } from "@/components/Home/ContactSection";
 import { StatusBar } from "@/components/Home/StatusBar";
-import { ClockDisplay } from "@/components/ClockDisplay";
 import { useAccentTheme } from "@/hooks/useAccentTheme";
 
 const Index = () => {
@@ -85,7 +84,6 @@ const Index = () => {
               );
             })}
           </div>
-          <span style={{ flex: "none", fontSize: "12px", color: "var(--tx-faint)" }}>◷ <ClockDisplay /></span>
         </div>
       </header>
 

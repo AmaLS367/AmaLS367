@@ -1,5 +1,4 @@
 import React from "react";
-import { ClockDisplay } from "@/components/ClockDisplay";
 
 export const StatusBar: React.FC = () => {
   return (
@@ -9,7 +8,6 @@ export const StatusBar: React.FC = () => {
       <span style={{ flex: 1 }}></span>
       <span style={{ display: "flex", alignItems: "center", padding: "0 12px", color: "var(--tx-dim)" }}>utf-8</span>
       <span style={{ display: "flex", alignItems: "center", padding: "0 12px", color: "var(--tx-dim)" }}>© {new Date().getFullYear()} AmaLS367</span>
-      <span style={{ display: "flex", alignItems: "center", padding: "0 12px", background: "var(--c2)", color: "var(--bg)", fontWeight: 700 }}>◷ <ClockDisplay /></span>
     </footer>
   );
 };
