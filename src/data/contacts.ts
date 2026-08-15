@@ -5,8 +5,11 @@ export type ContactItem = {
 };
 
 export const contactsData: ContactItem[] = [
-  { key: "github",   value: "AmaLS367",          href: "https://github.com/AmaLS367" },
-  { key: "gitlab",   value: "AmaLS367",          href: "https://gitlab.com/AmaLS367" },
-  { key: "email",    value: "amalsdev367@gmail.com", href: "mailto:amalsdev367@gmail.com" },
-  { key: "telegram", value: "@Amanel0",           href: "https://t.me/Amanel0" }
+  { key: "telegram", value: "@Amanel0",       href: "https://t.me/Amanel0" },
+  { key: "github",   value: "AmaLS367",       href: "https://github.com/AmaLS367" },
+  { key: "linkedin", value: "levon-levonyan", href: "https://am.linkedin.com/in/levon-levonyan-076bb7423" },
+  { key: "habr",     value: "amadev",         href: "https://career.habr.com/amadev" },
+  { key: "fiverr",   value: "ama_ls",         href: "https://www.fiverr.com/ama_ls" },
+  { key: "kwork",    value: "ama_ls",         href: "https://kwork.ru/user/ama_ls" },
+  { key: "website",  value: "amadev.tech",    href: "https://amadev.tech" }
 ];

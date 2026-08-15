@@ -69,7 +69,20 @@ export function execCommand(raw: string): CommandResult {
     return { action: { type: "none" }, lines: [makeLine("projects/   stack/   services/   contact/   about.txt", C.te), makeLine("")] };
   }
 
-  if (base === "whoami" || base === "about" || (base === "cat" && (arg === "about" || arg === "about.txt"))) {
+  if (base === "whoami") {
+    return {
+      action: { type: "none" },
+      lines: [
+      makeLine("Levon Levonyan (amadev)", C.cy, "700"),
+      makeLine("Backend & Automation Engineer.", C.te),
+      makeLine("I build practical systems for real workflows: APIs, automations, desktop"),
+      makeLine("tools, document engines, data tools, and self-hosted platforms."),
+      makeLine("")
+      ]
+    };
+  }
+
+  if (base === "about" || (base === "cat" && (arg === "about" || arg === "about.txt"))) {
     return {
       action: { type: "none" },
       lines: [
@@ -77,6 +90,17 @@ export function execCommand(raw: string): CommandResult {
       makeLine("Backend, automation & desktop-tools developer."),
       makeLine("I build practical systems for real workflows: APIs, automations, desktop"),
       makeLine("tools, document engines, data tools, and self-hosted platforms."),
+      makeLine("")
+      ]
+    };
+  }
+
+  if (base === "lucy") {
+    return {
+      action: { type: "none" },
+      lines: [
+      makeLine("Hi! I am Lucy, Levon's resident AI agent & system orchestrator. 🤖✨", C.cy),
+      makeLine("Operating system and automated workflows running smoothly!", C.mu),
       makeLine("")
       ]
     };

@@ -1,6 +1,7 @@
 import { describe, it, expect } from "vitest";
 import { execCommand, getBanner } from "@/lib/commands";
 import { servicesData } from "@/data/services";
+import { contactsData } from "@/data/contacts";
 
 describe("getBanner", () => {
   it("returns 4 lines", () => {
@@ -28,7 +29,19 @@ describe("execCommand", () => {
 
   it("whoami returns developer tagline", () => {
     const result = execCommand("whoami");
-    expect(result.lines[0].text).toBe("amals367");
+    expect(result.lines[0].text).toBe("Levon Levonyan (amadev)");
+  });
+
+  it("lucy returns intro message", () => {
+    const result = execCommand("lucy");
+    expect(result.lines[0].text).toMatch(/Lucy/);
+  });
+
+  it("contact lists all contact entries", () => {
+    const result = execCommand("contact");
+    contactsData.forEach((c) => {
+      expect(result.lines.some((l) => l.text.includes(c.value) && l.text.includes(c.href))).toBe(true);
+    });
   });
 
   it("cat with known project returns project name as first line", () => {
