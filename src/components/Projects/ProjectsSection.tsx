@@ -81,20 +81,19 @@ export function ProjectsSection() {
                   style={{
                     width: "100%", textAlign: "left", cursor: "pointer",
                     background: "transparent", border: "none",
-                    display: "grid", gridTemplateColumns: "20px 84px 1fr auto",
-                    alignItems: "center", gap: "12px", padding: "13px 18px",
+                    padding: "13px 18px",
                     color: "inherit", fontFamily: "inherit", fontSize: "13.5px",
                     transition: "background .15s ease"
                   }}
-                  className="hover:bg-[rgba(255,190,92,.05)]"
+                  className="hover:bg-[rgba(255,190,92,.05)] grid grid-cols-[20px_1fr] md:grid-cols-[20px_84px_1fr_auto] items-center gap-3"
                 >
                   <span style={{ color: "var(--c2)" }}>{isOpen ? "▾" : "▸"}</span>
-                  <span style={{ color: "var(--tx-dim)", fontSize: "12px" }}>drwxr-xr-x</span>
+                  <span style={{ color: "var(--tx-dim)", fontSize: "12px" }} className="hidden md:inline">drwxr-xr-x</span>
                   <span style={{ minWidth: 0 }}>
                     <span style={{ color: "var(--tx-bright)", fontWeight: 600 }}>{p.name}</span>
                     <span style={{ color: "var(--tx-mid)" }}>  — {p.tagline}</span>
                   </span>
-                  <span style={{ color: "var(--tx-dim)", fontSize: "12px", whiteSpace: "nowrap" }}>
+                  <span style={{ color: "var(--tx-dim)", fontSize: "12px", whiteSpace: "nowrap" }} className="hidden md:inline">
                     {p.stack[0].toLowerCase()} · {p.status.toLowerCase()}
                   </span>
                 </button>
@@ -104,7 +103,10 @@ export function ProjectsSection() {
                   style={{ display: "grid", gridTemplateRows: isOpen ? "1fr" : "0fr", transition: "grid-template-rows .35s ease" }}
                 >
                   <div style={{ overflow: "hidden" }}>
-                    <div style={{ padding: "4px 18px 22px 116px", background: "rgba(255,138,61,.03)" }}>
+                    <div
+                      className="pt-1 pr-[18px] pb-[22px] pl-[18px] md:pl-[116px]"
+                      style={{ background: "rgba(255,138,61,.03)" }}
+                    >
                       <p className="font-body" style={{ margin: "0 0 16px", color: "#bda88c", fontSize: "14px", lineHeight: 1.65, maxWidth: "70ch" }}>
                         {p.overview}
                       </p>

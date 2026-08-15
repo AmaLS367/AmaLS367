@@ -23,19 +23,19 @@ export const ContactSection = () => {
               target="_blank"
               rel="noreferrer noopener"
               style={{
-                display: "grid",
-                gridTemplateColumns: "120px 1fr auto",
-                alignItems: "center",
-                gap: "12px",
                 padding: "14px 18px",
                 textDecoration: "none",
                 borderBottom: "1px solid var(--line-1)",
                 transition: "background .15s ease"
               }}
-              className="hover:bg-[rgba(255,190,92,.05)] font-mono"
+              className="hover:bg-[rgba(255,190,92,.05)] font-mono grid grid-cols-[1fr_auto] items-center gap-3 md:grid-cols-[120px_1fr_auto]"
             >
-              <span style={{ color: "var(--tx-mid)", fontSize: "13px" }}>{c.key}</span>
-              <span style={{ color: "var(--tx-bright)", fontSize: "14px" }}><span style={{ color: "var(--tx-faint)" }}>= </span>{c.value}</span>
+              <div className="min-w-0 md:contents">
+                <span style={{ color: "var(--tx-mid)", fontSize: "13px" }} className="block md:inline">{c.key}</span>
+                <span style={{ color: "var(--tx-bright)", fontSize: "14px", wordBreak: "break-word" }} className="block md:inline">
+                  <span style={{ color: "var(--tx-faint)" }}>= </span>{c.value}
+                </span>
+              </div>
               <span style={{ color: "var(--c2)", fontSize: "15px" }}>↗</span>
             </a>
           ))}
