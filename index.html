@@ -9,6 +9,8 @@
     <meta name="author" content="AmaLS367" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="canonical" href="https://amadev.tech/" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="theme-color" content="#0a0805" />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
@@ -26,6 +28,50 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Structured data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://amadev.tech/#person",
+            "name": "Levon Levonyan",
+            "url": "https://amadev.tech",
+            "jobTitle": "Backend & Automation Developer",
+            "sameAs": [
+              "https://am.linkedin.com/in/levon-levonyan-076bb7423",
+              "https://career.habr.com/amadev",
+              "https://github.com/AmaLS367",
+              "https://t.me/Amanel0",
+              "https://www.fiverr.com/ama_ls",
+              "https://kwork.ru/user/ama_ls",
+              "https://g.dev/amadev"
+            ]
+          },
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://amadev.tech/#service",
+            "name": "Levon Levonyan",
+            "url": "https://amadev.tech",
+            "image": "https://amadev.tech/og.png",
+            "founder": {
+              "@id": "https://amadev.tech/#person"
+            },
+            "sameAs": [
+              "https://am.linkedin.com/in/levon-levonyan-076bb7423",
+              "https://career.habr.com/amadev",
+              "https://github.com/AmaLS367",
+              "https://t.me/Amanel0",
+              "https://www.fiverr.com/ama_ls",
+              "https://kwork.ru/user/ama_ls",
+              "https://g.dev/amadev"
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
 
   <body class="dark">
