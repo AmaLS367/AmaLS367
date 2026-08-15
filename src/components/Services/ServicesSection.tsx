@@ -1,6 +1,7 @@
 import { servicesData } from "@/data/services";
 import { C } from "@/data/theme";
 import { Reveal } from "@/components/Reveal";
+import { SectionHeader } from "@/components/SectionHeader";
 
 export function ServicesSection() {
   return (
@@ -10,13 +11,7 @@ export function ServicesSection() {
     >
       <div style={{ maxWidth: "1120px", margin: "0 auto", padding: "96px 20px" }}>
         <Reveal>
-          <div className="font-mono" style={{ display: "flex", alignItems: "center", gap: "10px", fontSize: "13px", color: "var(--c1)", marginBottom: "8px" }}>
-            <span style={{ color: "var(--tx-faint)" }}>┌─[</span>
-            <span>services</span>
-            <span style={{ color: "var(--tx-faint)" }}>]</span>
-            <span style={{ flex: 1, height: "1px", background: "var(--line-2)" }}></span>
-            <span style={{ color: "var(--tx-faint)" }}>what I build</span>
-          </div>
+          <SectionHeader title="services" label="what I build" />
           <h2 className="font-display" style={{ margin: "0 0 2px", fontSize: "clamp(26px,3.6vw,38px)", fontWeight: 700, letterSpacing: "-.02em", color: "var(--tx-bright)" }}>
             What I can build for you
           </h2>

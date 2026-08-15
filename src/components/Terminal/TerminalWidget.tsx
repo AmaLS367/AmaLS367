@@ -91,6 +91,8 @@ export function TerminalWidget() {
       <div
         className="term-scroll"
         ref={outRef}
+        aria-live="polite"
+        aria-atomic="false"
         style={{ height: "330px", overflowY: "auto", padding: "16px 18px 8px", fontSize: "13.5px", lineHeight: 1.6 }}
       >
         {lines.map((ln, idx) => (

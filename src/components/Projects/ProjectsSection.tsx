@@ -2,6 +2,7 @@ import { useState, useMemo } from "react";
 import { projectsData } from "@/data/projects";
 import { C } from "@/data/theme";
 import { Reveal } from "@/components/Reveal";
+import { SectionHeader } from "@/components/SectionHeader";
 
 const FILTER_TAGS = ["All", "Backend", "Automation", "Desktop", "AI", "CRM", "Documents"] as const;
 type FilterTag = typeof FILTER_TAGS[number];
@@ -20,11 +21,7 @@ export function ProjectsSection() {
   return (
     <section id="projects" style={{ maxWidth: "1120px", margin: "0 auto", padding: "96px 20px 48px" }}>
       <Reveal>
-        <div className="font-mono" style={{ display: "flex", alignItems: "center", gap: "10px", fontSize: "13px", color: "var(--c1)", marginBottom: "8px" }}>
-          <span style={{ color: "var(--tx-faint)" }}>┌─[</span><span>projects</span><span style={{ color: "var(--tx-faint)" }}>]</span>
-          <span style={{ flex: 1, height: "1px", background: "var(--line-2)" }}></span>
-          <span style={{ color: "var(--tx-faint)" }}>{filtered.length} dirs</span>
-        </div>
+        <SectionHeader title="projects" label={`${filtered.length} dirs`} />
         <h2 className="font-display" style={{ margin: "0 0 2px", fontSize: "clamp(26px,3.6vw,38px)", fontWeight: 700, letterSpacing: "-.02em", color: "var(--tx-bright)" }}>
           Featured projects
         </h2>

@@ -1,16 +1,13 @@
 import React from "react";
 import { contactsData } from "@/data/contacts";
 import { Reveal } from "@/components/Reveal";
+import { SectionHeader } from "@/components/SectionHeader";
 
 export const ContactSection = () => {
   return (
     <section id="contact">
       <Reveal style={{ maxWidth: "1120px", margin: "0 auto", padding: "96px 20px 72px" }}>
-        <div className="font-mono" style={{ display: "flex", alignItems: "center", gap: "10px", fontSize: "13px", color: "var(--c1)", marginBottom: "8px" }}>
-          <span style={{ color: "var(--tx-faint)" }}>┌─[</span><span>contact</span><span style={{ color: "var(--tx-faint)" }}>]</span>
-          <span style={{ flex: 1, height: "1px", background: "var(--line-2)" }}></span>
-          <span style={{ color: "var(--tx-faint)" }}>contact.toml</span>
-        </div>
+        <SectionHeader title="contact" label="contact.toml" />
         <h2 className="font-display" style={{ margin: "0 0 2px", fontSize: "clamp(26px,3.6vw,38px)", fontWeight: 700, letterSpacing: "-.02em", color: "var(--tx-bright)" }}>Get in touch</h2>
         <p style={{ margin: "8px 0 0", color: "var(--tx-body)", fontSize: "14px" }}>Best ways to reach me. I usually respond within a day.</p>
 

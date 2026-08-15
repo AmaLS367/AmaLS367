@@ -1,16 +1,13 @@
 import React from "react";
 import { stackData } from "@/data/stack";
 import { Reveal } from "@/components/Reveal";
+import { SectionHeader } from "@/components/SectionHeader";
 
 export const StackSection = () => {
   return (
     <section id="stack" style={{ borderTop: "1px solid var(--line-1)", background: "rgba(15,11,6,.5)" }}>
       <Reveal style={{ maxWidth: "1120px", margin: "0 auto", padding: "96px 20px" }}>
-        <div className="font-mono" style={{ display: "flex", alignItems: "center", gap: "10px", fontSize: "13px", color: "var(--c1)", marginBottom: "8px" }}>
-          <span style={{ color: "var(--tx-faint)" }}>┌─[</span><span>stack</span><span style={{ color: "var(--tx-faint)" }}>]</span>
-          <span style={{ flex: 1, height: "1px", background: "var(--line-2)" }}></span>
-          <span style={{ color: "var(--tx-faint)" }}>tree</span>
-        </div>
+        <SectionHeader title="stack" label="tree" />
         <h2 className="font-display" style={{ margin: "0 0 2px", fontSize: "clamp(26px,3.6vw,38px)", fontWeight: 700, letterSpacing: "-.02em", color: "var(--tx-bright)" }}>Tech stack</h2>
         <p style={{ margin: "8px 0 0", color: "var(--tx-body)", fontSize: "14px" }}>The tools I reach for to ship reliable systems.</p>
 
