@@ -8,7 +8,7 @@ export const useAccentTheme = () => {
       if (saved === "amber" || saved === "cyan" || saved === "green" || saved === "mono") {
         return saved as ThemeName;
       }
-    } catch (e) {
+    } catch {
       // ignore
     }
     return "amber";
@@ -17,7 +17,7 @@ export const useAccentTheme = () => {
   const handleSetAccent = (themeName: ThemeName) => {
     try {
       localStorage.setItem("amadev_accent", themeName);
-    } catch (e) {
+    } catch {
       // ignore
     }
     setAccent(themeName);

@@ -34,7 +34,7 @@ export function TerminalWidget() {
     if (result.action.type === "openUrl") {
       try {
         window.open(result.action.url, "_blank", "noopener");
-      } catch (_) {
+      } catch {
         // ignore
       }
     }
