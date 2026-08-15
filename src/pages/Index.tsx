@@ -6,12 +6,11 @@ import { HeroSection } from "@/components/Home/HeroSection";
 import { StackSection } from "@/components/Home/StackSection";
 import { ContactSection } from "@/components/Home/ContactSection";
 import { StatusBar } from "@/components/Home/StatusBar";
+import { ClockDisplay } from "@/components/ClockDisplay";
 import { useAccentTheme } from "@/hooks/useAccentTheme";
-import { useClock } from "@/hooks/useClock";
 
 const Index = () => {
   const { accent, handleSetAccent, c1, c2 } = useAccentTheme();
-  const { formatClock } = useClock();
 
   return (
     <div
@@ -52,12 +51,15 @@ const Index = () => {
             <span style={{ width: "11px", height: "11px", borderRadius: "999px", background: "#ffbd2e" }}></span>
             <span style={{ width: "11px", height: "11px", borderRadius: "999px", background: "var(--c1)" }}></span>
           </div>
-          <div style={{ display: "flex", gap: "2px", flex: 1, minWidth: 0, overflow: "hidden" }}>
-            <a href="#top" style={{ flex: "none", display: "inline-flex", alignItems: "center", gap: "6px", padding: "6px 14px", fontSize: "12.5px", textDecoration: "none", color: "var(--bg)", background: "var(--c1)", borderRadius: "5px 5px 0 0" }}>● ama.dev</a>
-            <a href="#services" className="text-[#8a7a63] hover:text-[#ece0cf] transition-colors" style={{ flex: "none", padding: "6px 14px", fontSize: "12.5px", textDecoration: "none" }}>services</a>
-            <a href="#projects" className="text-[#8a7a63] hover:text-[#ece0cf] transition-colors" style={{ flex: "none", padding: "6px 14px", fontSize: "12.5px", textDecoration: "none" }}>projects</a>
-            <a href="#stack" className="text-[#8a7a63] hover:text-[#ece0cf] transition-colors" style={{ flex: "none", padding: "6px 14px", fontSize: "12.5px", textDecoration: "none" }}>stack</a>
-            <a href="#contact" className="text-[#8a7a63] hover:text-[#ece0cf] transition-colors" style={{ flex: "none", padding: "6px 14px", fontSize: "12.5px", textDecoration: "none" }}>contact</a>
+          <div
+            className="nav-scroll"
+            style={{ display: "flex", gap: "2px", flex: 1, minWidth: 0, overflowX: "auto", overflowY: "hidden", WebkitOverflowScrolling: "touch" }}
+          >
+            <a href="#top" style={{ flex: "none", display: "inline-flex", alignItems: "center", gap: "6px", padding: "6px 14px", fontSize: "12.5px", textDecoration: "none", color: "var(--bg)", background: "var(--c1)", borderRadius: "5px 5px 0 0", whiteSpace: "nowrap" }}>● ama.dev</a>
+            <a href="#services" className="text-[#8a7a63] hover:text-[#ece0cf] transition-colors" style={{ flex: "none", padding: "6px 14px", fontSize: "12.5px", textDecoration: "none", whiteSpace: "nowrap" }}>services</a>
+            <a href="#projects" className="text-[#8a7a63] hover:text-[#ece0cf] transition-colors" style={{ flex: "none", padding: "6px 14px", fontSize: "12.5px", textDecoration: "none", whiteSpace: "nowrap" }}>projects</a>
+            <a href="#stack" className="text-[#8a7a63] hover:text-[#ece0cf] transition-colors" style={{ flex: "none", padding: "6px 14px", fontSize: "12.5px", textDecoration: "none", whiteSpace: "nowrap" }}>stack</a>
+            <a href="#contact" className="text-[#8a7a63] hover:text-[#ece0cf] transition-colors" style={{ flex: "none", padding: "6px 14px", fontSize: "12.5px", textDecoration: "none", whiteSpace: "nowrap" }}>contact</a>
           </div>
           <div style={{ flex: "none", display: "flex", alignItems: "center", gap: "7px" }} title="theme">
             {(["amber", "cyan", "green", "mono"] as const).map(name => {
@@ -83,7 +85,7 @@ const Index = () => {
               );
             })}
           </div>
-          <span style={{ flex: "none", fontSize: "12px", color: "var(--tx-faint)" }}>◷ {formatClock()}</span>
+          <span style={{ flex: "none", fontSize: "12px", color: "var(--tx-faint)" }}>◷ <ClockDisplay /></span>
         </div>
       </header>
 
@@ -95,7 +97,7 @@ const Index = () => {
         <ContactSection />
       </main>
 
-      <StatusBar clockFormat={formatClock()} />
+      <StatusBar />
     </div>
   );
 };

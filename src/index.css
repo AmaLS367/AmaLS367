@@ -177,6 +177,18 @@
   .term-scroll::-webkit-scrollbar-track {
     background: transparent;
   }
+
+  /* Header nav custom scrollbar, for narrow screens where tabs overflow */
+  .nav-scroll::-webkit-scrollbar {
+    height: 4px;
+  }
+  .nav-scroll::-webkit-scrollbar-thumb {
+    background: #3a2c18;
+    border-radius: 8px;
+  }
+  .nav-scroll::-webkit-scrollbar-track {
+    background: transparent;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
