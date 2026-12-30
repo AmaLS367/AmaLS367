@@ -18,8 +18,9 @@ it("switches the theme and remembers it", () => {
   expect(localStorage.getItem("theme")).toBe("light");
 });
 
-it("links to the right Telegram and never prints a star count", () => {
+it("links to the right contacts and never prints a star count", () => {
   expect(screen.getByRole("link", { name: "Telegram" })).toHaveAttribute("href", "https://t.me/Amanel0");
+  expect(screen.getByRole("link", { name: "ama@amadev.tech" })).toHaveAttribute("href", "mailto:ama@amadev.tech");
   expect(document.body.textContent).not.toMatch(/\d+\s*(stars|★)/i);
 });
 

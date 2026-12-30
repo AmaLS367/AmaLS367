@@ -12,5 +12,5 @@ export const MORE = [
 export const CONTACTS = [
   { name: "Telegram", href: "https://t.me/Amanel0" },
   { name: "GitHub", href: REPO },
-  { name: "amalsdev367@gmail.com", href: "mailto:amalsdev367@gmail.com" },
+  { name: "ama@amadev.tech", href: "mailto:ama@amadev.tech" },
 ];

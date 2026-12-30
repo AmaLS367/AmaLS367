@@ -13,7 +13,7 @@
   <a href="https://github.com/sponsors/AmaLS367">
     <img src="https://img.shields.io/badge/Sponsor-GitHub-ff69b4?style=for-the-badge&logo=githubsponsors" alt="GitHub Sponsors">
   </a>
-  <a href="https://t.me/amals367">
+  <a href="https://t.me/Amanel0">
     <img src="https://img.shields.io/badge/Telegram-Contact-26A5E4?style=for-the-badge&logo=telegram" alt="Telegram">
   </a>
   <a href="https://www.kwork.ru/user/amals367">
@@ -178,8 +178,8 @@
 <div align="center">
 
 <p>
-  <a href="https://t.me/amals367">
-    <img src="https://img.shields.io/badge/Telegram-@amals367-26A5E4?style=for-the-badge&logo=telegram" alt="Telegram">
+  <a href="https://t.me/Amanel0">
+    <img src="https://img.shields.io/badge/Telegram-@Amanel0-26A5E4?style=for-the-badge&logo=telegram" alt="Telegram">
   </a>
   <a href="https://github.com/sponsors/AmaLS367">
     <img src="https://img.shields.io/badge/Sponsor-GitHub-ff69b4?style=for-the-badge&logo=githubsponsors" alt="Sponsor">
