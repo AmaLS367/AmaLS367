@@ -1,33 +1,36 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ama.dev — Backend & Automation Developer</title>
+    <script>
+      try {
+        if (localStorage.getItem("theme") === "light") document.documentElement.dataset.theme = "light";
+      } catch {
+        // Storage can be blocked; keep the dark default.
+      }
+    </script>
+    <title>Ama. AI, faster, lighter, and easier to trust</title>
     <!-- Primary meta -->
-    <meta name="description" content="Backend, automation &amp; desktop tools developer. I build APIs, automations, document engines, Telegram bots, scrapers, and self-hosted platforms." />
+    <meta name="description" content="Ama builds open-source AI tools: AmaFloat, FaultWarden, InferWeave, TradeMcp. Play with them right on the page." />
     <meta name="author" content="AmaLS367" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="canonical" href="https://amadev.tech/" />
     <link rel="manifest" href="/site.webmanifest" />
-    <meta name="theme-color" content="#0a0805" />
+    <meta name="theme-color" content="#000000" />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://amadev.tech/" />
-    <meta property="og:title" content="ama.dev — Backend &amp; Automation Developer" />
-    <meta property="og:description" content="Backend, automation &amp; desktop tools developer. I build APIs, automations, document engines, Telegram bots, scrapers, and self-hosted platforms." />
+    <meta property="og:title" content="Ama. AI, faster, lighter, and easier to trust" />
+    <meta property="og:description" content="Ama builds open-source AI tools: AmaFloat, FaultWarden, InferWeave, TradeMcp. Play with them right on the page." />
     <meta property="og:image" content="https://amadev.tech/og.png" />
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="ama.dev — Backend &amp; Automation Developer" />
-    <meta name="twitter:description" content="Backend, automation &amp; desktop tools developer. I build APIs, automations, document engines, Telegram bots, scrapers, and self-hosted platforms." />
+    <meta name="twitter:title" content="Ama. AI, faster, lighter, and easier to trust" />
+    <meta name="twitter:description" content="Ama builds open-source AI tools: AmaFloat, FaultWarden, InferWeave, TradeMcp. Play with them right on the page." />
     <meta name="twitter:image" content="https://amadev.tech/og.png" />
-
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
 
     <!-- Structured data -->
     <script type="application/ld+json">
@@ -74,8 +77,9 @@
     </script>
   </head>
 
-  <body class="dark">
+  <body>
     <div id="root"></div>
+    <noscript>This page needs JavaScript. My work: <a href="https://github.com/AmaLS367">github.com/AmaLS367</a></noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
